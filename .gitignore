@@ -1,0 +1,20 @@
+# Build outputs
+/build/
+/app/build/
+*.apk
+*.aab
+
+# Local config
+local.properties
+*.iml
+.gradle/
+
+# Android Studio
+.idea/
+*.DS_Store
+
+# Log files
+*.txt
+
+# Preview server
+/preview/
